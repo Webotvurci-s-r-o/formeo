@@ -9,7 +9,7 @@ class PhoneControl extends Control {
         type: 'tel',
         required: false,
         className: '',
-        pattern: '^((\\+|00)\\d{1,3})?[- .]?\\d{3,4}[- .]?\\d{3,4}[- .]?\\d{0,4}$',
+        pattern: '^((\\+|00)\\d{1,3})?[\\- .]?\\d{3,4}[\\- .]?\\d{3,4}[\\- .]?\\d{0,4}$',
         title: i18n.get('phonePattern'),
       },
       config: {
